@@ -4,7 +4,7 @@
 ![Streamlit](https://img.shields.io/badge/Streamlit-1.28%2B-ff4b4b)
 ![Numba](https://img.shields.io/badge/Numba-High%20Performance-00a3e0)
 
-> **Live Demo:** [Click here to view the Dashboard](https://your-app-link-here) *(Add this link after you deploy!)*
+> **Live Demo:** [Click here to view the Dashboard](https://high-performance-ising-model.streamlit.app/) 
 
 ## 📖 Overview
 An interactive **Monte Carlo simulation** of ferromagnetic phase transitions using the Metropolis algorithm. 
@@ -60,5 +60,5 @@ Built with **Streamlit** to visualize the physics in real-time.
 
 1. **Clone the repository:**
    ```bash
-   git clone https://github.com/yourusername/ising-model-performance.git
+   git clone https://github.com/samdanisayam/ising-model-performance.git
    cd ising-model-performance
